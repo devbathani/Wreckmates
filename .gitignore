@@ -1,0 +1,5 @@
+.tools/
+build/
+.godot/
+.DS_Store
+__pycache__/

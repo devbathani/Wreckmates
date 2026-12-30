@@ -1,0 +1,21 @@
+Historical v0.1.0 measurements. See audit/package.log and audit/after.log for v0.2.0.
+.tools/verified.log:garage fps 118.555402421494 calls 82 primitives 406256
+.tools/verified.log:lobby fps 115.646710862985 calls 82 primitives 404782
+.tools/verified.log:pine fps 120.046758212324 calls 180 primitives 431152
+.tools/verified.log:mesa fps 119.979423528865 calls 169 primitives 493202
+.tools/verified.log:docks fps 119.875329657157 calls 177 primitives 414058
+.tools/verified.log:pause fps 144.917560023042 calls 177 primitives 425148
+.tools/verified.log:results fps 144.720156442489 calls 72 primitives 403746
+.tools/verified.log:credits fps 120.042615128371 calls 89 primitives 408462
+.tools/round.log:Practice fps 117.208942490869 pickup true hidden true returned true used true scores [[1, 0, 0], [-1, 0, 0], [-2, 0, 0]]
+.tools/round.log:Practice check PASS
+.tools/low.log:garage fps 120.715177066531 calls 66 primitives 98244
+.tools/low.log:lobby fps 117.067403020632 calls 66 primitives 96768
+.tools/low.log:pine fps 98.4164788552195 calls 135 primitives 71208
+.tools/low.log:mesa fps 144.930424338166 calls 123 primitives 78610
+.tools/low.log:docks fps 144.888164448067 calls 141 primitives 69112
+.tools/low.log:pause fps 144.923598090632 calls 145 primitives 73890
+.tools/low.log:results fps 145.026848095254 calls 56 primitives 95732
+.tools/low.log:credits fps 116.375316213555 calls 73 primitives 100448
+.tools/signed-round.log:Practice fps 119.500646926832 pickup true hidden true returned true used true scores [[1, 0, 0], [-1, 0, 0], [-2, 0, 0]]
+.tools/signed-round.log:Practice check PASS

@@ -1,0 +1,12 @@
+drive.wav is NOT covered by this repository's MIT License.
+
+It is adapted from "Interior Car on Highway with High RPM Engine and Road
+Noise" by jadeallencook, via Pixabay:
+https://pixabay.com/sound-effects/film-special-effects-interior-car-on-highway-with-high-rpm-engine-and-road-noise-339224/
+
+Pixabay Content License: https://pixabay.com/service/license-summary/
+Full terms:              https://pixabay.com/service/terms/
+
+It is included only as a component of Wreckmates. Do not sell or distribute it
+on its own, for example as a sound file or in a sound pack. To reuse the sound
+in another project, get the original from Pixabay under Pixabay's terms.

@@ -1,0 +1,12 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Three drivers ready
+RESULTS [[444592891, 1, 0], [1, 0, 1], [1815043334, 0, 0]] box + return, knockout + respawn verified
+Rematch confirmed on Red Mesa, guest departed
+PASS host saw departure
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+RESULTS [[444592891, 1, 0], [1, 0, 1], [1815043334, 0, 0]] box + return, knockout + respawn verified
+Rematch confirmed on Red Mesa, guest departed
+PASS host loss during rematch
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+RESULTS [[444592891, 1, 0], [1, 0, 1], [1815043334, 0, 0]] box + return, knockout + respawn verified
+PASS client quit during rematch

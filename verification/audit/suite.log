@@ -1,0 +1,48 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS No reset or weapon actions queued through countdown
+PASS Frost speed cap applies in reverse
+PASS No stale pickup contact after disconnect
+PASS Correct a car pushed inside cover
+PASS Snapshot order independent of dictionary insertion
+PASS A projectile clearing a car's side is a miss
+PASS A rocket contacting the rear bumper registers
+PASS Manual reset cannot grant spawn protection
+PASS Private IPv4 joins only
+PASS Disconnect removes active shots on replicas
+PASS Practice opponent -1 can be eliminated
+PASS Eliminated car waits the full five seconds
+PASS Practice car returns with protection
+PASS Disconnect removes active shots on replicas
+PASS Practice opponent -2 can be eliminated
+PASS Eliminated car waits the full five seconds
+PASS Practice car returns with protection
+REGRESSION failures 0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Arena 0 boxes 15 score [[1, 0, 0], [2, 0, 0], [3, 0, 0]]
+Arena 1 boxes 14 score [[1, 0, 0], [2, 0, 0], [3, 0, 0]]
+Arena 2 boxes 14 score [[1, 0, 0], [2, 0, 0], [3, 0, 0]]
+Failures 0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Arena 0 collected 23 fired 20 scores [[-2, 5, 0], [1, 0, 1], [-1, 0, 4]]
+Arena 1 collected 21 fired 19 scores [[-1, 6, 0], [1, 0, 3], [-2, 0, 3]]
+Arena 2 collected 20 fired 17 scores [[-2, 3, 0], [-1, 1, 2], [1, 0, 2]]
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS Malformed preferences recover
+PASS Dedicated car shadow at most 1000 triangles
+PASS Wheel pivots, shell and brake lenses
+PASS Grading and dynamic shadows on High
+PASS Low removes dynamic shadows and rear lights immediately
+PASS High restores lights and preserves the match
+PASS Remote collision cannot silence local thump and crunch
+PASS Space triggers rocket and spatial flight sound
+PASS Flight cleanup and stable gear threshold
+PASS Mute stops voices and resets telemetry
+PASS Mixer leaves master effects unchanged on exit
+Runtime failures 0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS close during results

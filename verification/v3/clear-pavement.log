@@ -1,0 +1,7 @@
+Slipstream 72 v0.3.1
+9a2196864f06b9fe1a8f9ad34b6aa5a51c6e7bb876394bafdccdd9a57a928bdc  build/Slipstream-72-macOS.zip
+Checked packaged starting views on Timber Yard, Red Mesa and Neon Docks. Both spawn and pickup rings are absent.
+REGRESSION failures 0
+Failures 0
+Runtime failures 0
+PASS close during results

@@ -1,0 +1,67 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS No reset or weapon actions queued through countdown
+PASS Mine speed cap applies in reverse
+PASS No stale pickup contact after disconnect
+PASS Correct a car pushed inside cover
+PASS Snapshot order independent of dictionary insertion
+PASS A projectile clearing a car's side is a miss
+PASS A rocket contacting the rear bumper registers
+PASS Manual reset cannot grant spawn protection
+PASS Private IPv4 joins only
+PASS Disconnect removes active shots on replicas
+PASS Practice opponent -1 can be eliminated
+PASS Eliminated car waits the full five seconds
+PASS Practice car returns with protection
+PASS Disconnect removes active shots on replicas
+PASS Practice opponent -2 can be eliminated
+PASS Eliminated car waits the full five seconds
+PASS Practice car returns with protection
+PASS Only the three requested powers
+PASS Drift builds a sustained slip angle
+PASS Replicate active blade and drift
+PASS Grip recovers after Shift release
+PASS Near miss outside the teeth
+PASS Respawn protection blocks chainsaw
+PASS One side contact grants exactly one KO
+PASS Simultaneous active saws trade KOs
+PASS Saw expires after six seconds
+REGRESSION failures 0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Arena 0 boxes 15 score [[1, 0, 0], [2, 0, 0], [3, 0, 0]]
+Arena 1 boxes 14 score [[1, 0, 0], [2, 0, 0], [3, 0, 0]]
+Arena 2 boxes 14 score [[1, 0, 0], [2, 0, 0], [3, 0, 0]]
+Failures 0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Arena 0 collected 18 fired 15 scores [[-1, 6, 4], [-2, 6, 5], [1, 0, 3]]
+Arena 1 collected 15 fired 13 scores [[-2, 9, 3], [-1, 3, 5], [1, 0, 4]]
+Arena 2 collected 14 fired 10 scores [[-2, 6, 3], [-1, 4, 4], [1, 0, 3]]
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS Malformed preferences recover
+PASS Built-in music playback
+PASS Next song
+PASS Local MP3 playlist
+PASS Local WAV playback
+PASS Independent music mute
+PASS Dedicated car shadow at most 1000 triangles
+PASS Wheel pivots, shell and brake lenses
+PASS High detail rock batch visible
+PASS Grading and dynamic shadows on High
+PASS Low culls rock batch
+PASS Low removes dynamic shadows and rear lights immediately
+PASS High restores lights and preserves the match
+PASS Remote collision cannot silence local thump and crunch
+PASS Space triggers rocket and spatial flight sound
+PASS Flight cleanup and stable gear threshold
+PASS Shift plus steering generates tyre smoke
+PASS Active clockwise chain and spatial motor
+PASS Knockout clears active effects
+PASS Mute stops voices and resets telemetry
+PASS Mixer leaves master effects unchanged on exit
+Runtime failures 0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS close during results

@@ -1,0 +1,29 @@
+Slipstream 72 v0.3.0
+arm64 x86_64
+build/Slipstream 72.app: valid on disk
+build/Slipstream 72.app: satisfies its Designated Requirement
+4ba58221092abd9b487826eeaec54906f35a80c74e80eaa156d70a0ed971e497  build/Slipstream-72-macOS.zip
+high
+Loaded system CA certificates
+garage fps 119.963591050116 calls 80 primitives 212180
+lobby fps 120.046037655441 calls 80 primitives 210706
+pine fps 119.970607201236 calls 119 primitives 176015
+mesa fps 119.738252180733 calls 116 primitives 330709
+docks fps 119.997240063479 calls 128 primitives 205399
+pause fps 118.475691749945 calls 119 primitives 180659
+results fps 120.003000075002 calls 70 primitives 209670
+credits fps 119.885030255985 calls 87 primitives 214554
+practice
+Loaded system CA certificates
+Practice fps 113.257100325784 pickup true hidden true returned true used true scores [[-1, 4, 2], [-2, 4, 4], [1, 1, 3]]
+Practice check PASS
+ZIP contents match the tested application
+Arena 0 detail batch, GLB bounds and shared texture verified
+Arena 1 detail batch, GLB bounds and shared texture verified
+Arena 2 detail batch, GLB bounds and shared texture verified
+Low gameplay viewport checks included drift, blast and all arenas.
+The initial screenshot run stalled waiting for the results screen. A capped retry stopped during the lobby and reported the active music stream at forced exit.
+A fresh Low run with --fixed-fps 60 --disable-vsync --always-on-top captured all ten stages including results, with normal exit and no errors. Synthetic-frame timings are excluded.
+  Duration: 00:00:18.48, bitrate: 1411 kb/s
+mean_volume: -25.4 dB
+max_volume: -3.7 dB

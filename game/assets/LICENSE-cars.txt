@@ -1,0 +1,14 @@
+gt0.glb, gt1.glb and gt_shadow.glb are NOT covered by this repository's MIT
+License. They are licensed under CC BY-SA 4.0:
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Adapted from "(FREE) 1972 Datsun 240k GT" by Karol Miklas (lionsharp):
+https://sketchfab.com/3d-models/free-1972-datsun-240k-gt-b2303a552b444e5b8637fdf5169b41cb
+Changes: mesh, materials, wheel pivots, scale and levels of detail.
+
+Obtained through "Car.glb" by abhijeetkushwah114:
+https://sketchfab.com/3d-models/carglb-838e060c52fc487bb8708b1dd8bc3a90
+
+If you share a modified version, credit the author and keep the same license.
+The Datsun name and badges are trademarks of their owner. This project is not
+affiliated with or endorsed by them.

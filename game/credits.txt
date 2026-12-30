@@ -1,0 +1,22 @@
+WRECKMATES   /   ARENA COMBAT
+
+1972 Datsun 240K GT by Karol Miklas
+https://sketchfab.com/3d-models/free-1972-datsun-240k-gt-b2303a552b444e5b8637fdf5169b41cb
+CC BY-SA 4.0    https://creativecommons.org/licenses/by-sa/4.0/
+Adapted mesh, materials, wheel pivots, scale and levels of detail.
+The two adapted car models and shadow mesh remain under CC BY-SA 4.0.
+Supplied via Car.glb by abhijeetkushwah114
+https://sketchfab.com/3d-models/carglb-838e060c52fc487bb8708b1dd8bc3a90
+The listing says CC Attribution. This game follows the original license in the file.
+Datsun is a trademark of its owner. This game is not affiliated with or endorsed by them.
+
+Asphalt 05 by Amal Kumar, Poly Haven, CC0
+https://polyhaven.com/a/asphalt_05
+
+Game code and original arenas, graphics and audio by Dev Bathani, MIT License.
+Environment textures generated with OpenAI ImageGen.
+Engine sound adapted from a recording by jadeallencook, Pixabay Content License, not MIT
+https://pixabay.com/sound-effects/film-special-effects-interior-car-on-highway-with-high-rpm-engine-and-road-noise-339224/
+Other sound effects generated with OpenAI Sound and edited for the game, plus synthesized tires, pickups and impacts.
+Original instrumentals Copper Coast and Night Signal created with OpenAI Sound.
+Made with Blender and Godot Engine.

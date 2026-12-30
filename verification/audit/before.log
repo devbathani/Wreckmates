@@ -1,0 +1,7 @@
+BENCH Apple M3 Pro (Apple9) (1152, 720)
+BENCH high Timber Yard  117.7 fps  p95 9.51 ms  p99 16.38 ms  102 calls  355415 prim  duplicate moving poses 50.8%
+BENCH high Red Mesa  120.0 fps  p95 9.27 ms  p99 9.63 ms  103 calls  455816 prim  duplicate moving poses 44.8%
+BENCH high Neon Docks  120.0 fps  p95 8.78 ms  p99 9.29 ms  158 calls  451181 prim  duplicate moving poses 47.8%
+BENCH low Timber Yard  119.2 fps  p95 9.19 ms  p99 12.51 ms  79 calls  47667 prim  duplicate moving poses 49.7%
+BENCH low Red Mesa  118.2 fps  p95 9.28 ms  p99 13.28 ms  98 calls  142405 prim  duplicate moving poses 44.6%
+BENCH low Neon Docks  114.2 fps  p95 9.70 ms  p99 16.78 ms  112 calls  68644 prim  duplicate moving poses 47.1%

@@ -1,0 +1,12 @@
+FAIL No reset or weapon actions queued through countdown
+FAIL Frost speed cap applies in reverse
+FAIL No stale pickup contact after disconnect
+FAIL Correct a car pushed inside cover
+FAIL Snapshot order independent of dictionary insertion
+FAIL A projectile clearing a car's side is a miss
+FAIL Practice opponent -1 can be eliminated
+FAIL Eliminated car waits the full five seconds
+FAIL Practice car returns with protection
+FAIL Practice opponent -2 can be eliminated
+FAIL Eliminated car waits the full five seconds
+FAIL Practice car returns with protection

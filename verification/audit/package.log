@@ -1,0 +1,30 @@
+Slipstream 72 v0.2.0
+arm64 x86_64
+build/Slipstream 72.app: valid on disk
+build/Slipstream 72.app: satisfies its Designated Requirement
+No errors detected in compressed data of build/Slipstream-72-macOS.zip.
+c054f5148825e7dbc2aec2470f674cfe4cd17eab6b1009eb331c8b29fec1fa71  build/Slipstream-72-macOS.zip
+visual
+Loaded system CA certificates
+garage fps 119.73323435386 calls 77 primitives 157972
+lobby fps 120.224278391339 calls 77 primitives 156498
+pine fps 144.989261732803 calls 116 primitives 136071
+mesa fps 144.936463477823 calls 116 primitives 177916
+docks fps 145.00082469219 calls 133 primitives 174316
+pause fps 144.885015629471 calls 152 primitives 184570
+results fps 144.95116957475 calls 67 primitives 155462
+credits fps 120.025325343648 calls 84 primitives 160208
+low
+Loaded system CA certificates
+garage fps 119.831696382431 calls 65 primitives 101040
+lobby fps 120.039012679121 calls 65 primitives 55954
+pine fps 113.225599175718 calls 100 primitives 75120
+mesa fps 120.147721623736 calls 98 primitives 84610
+docks fps 119.852162357732 calls 109 primitives 82092
+pause fps 144.835964218275 calls 117 primitives 90234
+results fps 144.905747867621 calls 55 primitives 54918
+credits fps 120.131844699558 calls 72 primitives 59664
+round
+Loaded system CA certificates
+Practice fps 141.766217759116 pickup true hidden true returned true used true scores [[-1, 3, 0], [1, 0, 1], [-2, 0, 2]]
+Practice check PASS

@@ -1,0 +1,10 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Metal 4.0 - Forward Mobile - Using Device #0: Apple - Apple M3 Pro (Apple9)
+
+BENCH Apple M3 Pro (Apple9) (1152, 720)
+BENCH high Timber Yard  119.8 fps  p95 9.72 ms  p99 10.26 ms  89 calls  116485 prim  duplicate moving poses 0.0%
+BENCH high Red Mesa  120.0 fps  p95 9.72 ms  p99 10.18 ms  87 calls  155226 prim  duplicate moving poses 0.0%
+BENCH high Neon Docks  120.0 fps  p95 9.66 ms  p99 10.11 ms  112 calls  161673 prim  duplicate moving poses 0.0%
+BENCH low Timber Yard  120.0 fps  p95 9.59 ms  p99 9.96 ms  72 calls  49380 prim  duplicate moving poses 0.0%
+BENCH low Red Mesa  120.0 fps  p95 9.79 ms  p99 10.08 ms  71 calls  61170 prim  duplicate moving poses 0.0%
+BENCH low Neon Docks  120.0 fps  p95 9.77 ms  p99 10.37 ms  89 calls  69452 prim  duplicate moving poses 0.0%
