@@ -8,7 +8,9 @@
 
 **Arena car combat for Mac and Windows. Fight two CPU drivers, or wreck your mates over Wi-Fi.**
 
-[How to play](#-how-to-play) · [Mac setup](#-setup-on-mac) · [Windows setup](#-setup-on-windows) · [Let an AI set it up](#-let-an-ai-set-it-up) · [License](#-license)
+**[⬇️ Download for Mac](https://github.com/devbathani/Wreckmates/releases/latest/download/Wreckmates-macOS.zip)** · **[⬇️ Download for Windows](https://github.com/devbathani/Wreckmates/releases/latest/download/Wreckmates-Windows.zip)**
+
+[Install](#-download-and-play) · [How to play](#-how-to-play) · [Mac setup](#-setup-on-mac) · [Windows setup](#-setup-on-windows) · [Let an AI set it up](#-let-an-ai-set-it-up) · [License](#-license)
 
 </div>
 
@@ -27,6 +29,26 @@ Wreckmates is a free, open source car combat game. There are no laps and no fini
 | 🌲 Timber Yard | 🏜️ Red Mesa | 🌃 Neon Docks |
 |:---:|:---:|:---:|
 | ![Timber Yard arena](verification/v3/pine-start.png) | ![Red Mesa arena](verification/v3/mesa-start.png) | ![Neon Docks arena](verification/v3/docks-start.png) |
+
+## 📦 Download and play
+
+The quickest way in. There's nothing else to install.
+
+| System | Download | Works on |
+|---|---|---|
+| 🍎 Mac | [**Wreckmates-macOS.zip**](https://github.com/devbathani/Wreckmates/releases/latest/download/Wreckmates-macOS.zip) (88 MB) | macOS 11 or later, Apple silicon or Intel |
+| 🪟 Windows | [**Wreckmates-Windows.zip**](https://github.com/devbathani/Wreckmates/releases/latest/download/Wreckmates-Windows.zip) (66 MB) | 64-bit Windows 10 or 11 |
+
+The apps aren't signed by a registered developer, so your computer will probably show a warning the first time. Only continue if you downloaded the game from this page.
+
+**Mac:** unzip it and open **Wreckmates**. If macOS blocks it, close the message, open **System Settings → Privacy & Security**, scroll down and click **Open Anyway**.
+
+**Windows:** right-click the zip, choose **Extract All**, then open **Wreckmates.exe**. If you see "Windows protected your PC", click **More info**, then **Run anyway**.
+
+> [!NOTE]
+> The Windows version is new and hasn't been tested on many PCs yet. If something breaks, please [open an issue](https://github.com/devbathani/Wreckmates/issues) with your Windows version and graphics card.
+
+Want to run it from the code or change it? Use the [Mac](#-setup-on-mac) or [Windows](#-setup-on-windows) setup below. All versions are on the [Releases page](https://github.com/devbathani/Wreckmates/releases).
 
 ## 🎮 How to play
 
@@ -71,7 +93,7 @@ If your computer asks about local network or firewall access, allow it on **priv
 
 ## 🍎 Setup on Mac
 
-Works on Apple silicon and Intel. Open **Terminal** and run:
+This runs the game from its source code. Works on Apple silicon and Intel. Open **Terminal** and run:
 
 ```bash
 git clone https://github.com/devbathani/Wreckmates.git
@@ -85,7 +107,7 @@ If your Mac offers to install the command line developer tools for `git`, accept
 
 ## 🪟 Setup on Windows
 
-For 64-bit Windows 10 or 11. Open **PowerShell** and run:
+This runs the game from its source code. For 64-bit Windows 10 or 11. Open **PowerShell** and run:
 
 ```powershell
 git clone https://github.com/devbathani/Wreckmates.git
@@ -100,9 +122,6 @@ No `git`? Install it, then open a new PowerShell window:
 ```powershell
 winget install --id Git.Git -e
 ```
-
-> [!NOTE]
-> Windows support is new and hasn't been tested on many PCs yet. If something breaks, please [open an issue](https://github.com/devbathani/Wreckmates/issues) with your Windows version and graphics card.
 
 **Prefer not to use git?** On either system, choose **Code → Download ZIP** on GitHub, extract it, open a terminal in that folder and run only the last command.
 
